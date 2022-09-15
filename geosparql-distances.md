@@ -1,6 +1,6 @@
 
-Documentation: [[galbiston](https://github.com/galbiston) /
-[geosparql-jena](https://github.com/galbiston/geosparql-jena)](https://github.com/galbiston/geosparql-jena)
+Documentation: [galbiston](https://github.com/galbiston) /
+[geosparql-jena](https://github.com/galbiston/geosparql-jena)
 
 ``` sparql
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
