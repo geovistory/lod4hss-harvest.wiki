@@ -1,4 +1,4 @@
 Documentation regarding Fuseki
 
 
-## [[generic-sparlq-queries|Generic SPARQL Queries]]
+## [Generic SPARQL Queries](generic-sparql-queries)
