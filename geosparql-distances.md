@@ -3,8 +3,25 @@
 
 ## Measurement units
 
-Measurement units use the [OGC Units of Measure 1.0](http://www.opengis.net/def/uom/OGC/1.0/)
+Measurement units use the [OGC Units of Measure 1.0](http://www.opengis.net/def/uom/OGC/1.0/) vocabulary
 
+<p>The following table gives some examples of units that are supported (additional
+units can be added to the <code>UnitsRegistry</code> using the <code>javax.measure.Unit</code> API.
+These URI are all in the namespace <code>http://www.opengis.net/def/uom/OGC/1.0/</code> and
+here use the prefix <code>units</code>.</p>
+
+
+URI | Description
+-- | --
+units:kilometre or units:kilometer | Kilometres
+units:metre or units:meter | Metres
+units:mile or units:statuteMile | Miles
+units:degree | Degrees
+units:radian | Radians
+
+
+<p>Full listing of default Units can be found in
+<code>org.apache.jena.geosparql.implementation.vocabulary.Unit_URI</code>.</p>
 
 [galbiston](https://github.com/galbiston) /
 [geosparql-jena](https://github.com/galbiston/geosparql-jena)
