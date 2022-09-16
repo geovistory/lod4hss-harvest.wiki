@@ -81,7 +81,7 @@ predicate properties after a dataset has been converted to GeoSPARQL
 structure (unless corresponding Geometry and Geometry Literals are 
 included).</p>
 <h4 dir="auto"><a id="user-content-filter-functions" class="anchor" aria-hidden="true" href="https://github.com/galbiston/geosparql-jena#filter-functions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h4><h4 dir="auto">Filter Functions</h4>
-<p dir="auto">These filter functions are available in the <code>http://jena.apache.org/function/spatial#</code> namespace and here use the prefix <code>spatialF</code>.</p>
+<p dir="auto">These filter functions are available in the **<code>http://jena.apache.org/function/spatial#</code> namespace** and here use the prefix <code>spatialF</code>.</p>
 
 
 Function Name | Description
