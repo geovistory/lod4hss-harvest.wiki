@@ -1,6 +1,22 @@
 
-Documentation: [galbiston](https://github.com/galbiston) /
+# Documentation
+
+## Measurement units
+
+Measurement units use the [OGC Units of Measure 1.0](http://www.opengis.net/def/uom/OGC/1.0/)
+
+
+[galbiston](https://github.com/galbiston) /
 [geosparql-jena](https://github.com/galbiston/geosparql-jena)
+
+
+
+
+
+# Examples
+
+
+
 
 ``` sparql
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
