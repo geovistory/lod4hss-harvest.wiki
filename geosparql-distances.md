@@ -1,7 +1,17 @@
 
 # Documentation
 
+Apache Jena GeoSPARQL
+
+An implementation of GeoSPARQL 1.0 standard for SPARQL query or API.
+
+Integration with Fuseki is provided either by using the [GeoSPARQL assembler](https://jena.apache.org/documentation/geosparql/geosparql-assembler.html) or using the self-contained original [jena-fuseki-geosparql](https://jena.apache.org/documentation/geosparql/geosparql-fuseki.html). In either case, this page describes the GeoSPARQL supported features.
+
+
+
 ## Measurement units
+
+(Source : [Apache Jena GeoSPARQL](https://jena.apache.org/documentation/geosparql/))
 
 Measurement units use the [OGC Units of Measure 1.0](http://www.opengis.net/def/uom/OGC/1.0/) vocabulary
 
