@@ -30,3 +30,21 @@ WHERE {
 GROUP BY ?property ?label
 ORDER BY DESC(?eff)
 ```
+
+
+## Get URI providers and their frequency
+
+```
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT (count(*) as ?eff) ?hostname WHERE {
+  #?s <https://ontome.net/property/1943> ?p
+  ?sub owl:sameAs ?uri .
+  # filter(contains(str(?uri),"idref"))
+  bind(strbefore(strafter(str(?uri),"//"),"/") as ?hostname)
+}  group by ?hostname
+order by desc(?eff)
+limit 10
+```
+
