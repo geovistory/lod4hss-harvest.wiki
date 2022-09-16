@@ -17,6 +17,27 @@ GROUP BY ?class ?label
 ORDER BY DESC(?eff)
 ```
 
+## Exemples d'URI
+
+```sparql
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?sub ?subLabel ?uri WHERE {
+  ?sub owl:sameAs ?uri ;
+       rdfs:label ?subLabel
+   filter(contains(str(?subLabel),"Kepl"))
+  # filter(contains(str(?uri),"idref"))
+  }  
+limit 10
+```
+
+
+
+
+
+
+
 ## Get frequency of properties
 ``` sparql
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
