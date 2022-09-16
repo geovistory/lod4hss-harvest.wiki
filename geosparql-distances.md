@@ -1,7 +1,7 @@
 
 # Documentation
 
-Apache Jena GeoSPARQL
+[Apache Jena GeoSPARQL](https://jena.apache.org/documentation/geosparql/)
 
 An implementation of GeoSPARQL 1.0 standard for SPARQL query or API.
 
