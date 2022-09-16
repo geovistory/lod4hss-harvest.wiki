@@ -41,14 +41,14 @@ Original documentation (before integration into Jena):
 [geosparql-jena](https://github.com/galbiston/geosparql-jena)
 
 
-<h2 dir="auto">Apache Jena Spatial Functions/WGS84 Geo Predicates</h2>
+<h3 dir="auto">Apache Jena Spatial Functions/WGS84 Geo Predicates</h3>
 <p dir="auto">The <code>jena-spatial</code> module contains several SPARQL functions for querying datasets using the WGS84 Geo predicates for latitude (<code>http://www.w3.org/2003/01/geo/wgs84_pos#lat</code>) and longitude (<code>http://www.w3.org/2003/01/geo/wgs84_pos#long</code>).
 These <code>jena-spatial</code> functions are supported for both Geo 
 predicates and Geometry Literals, i.e. a GeoSPARQL dataset.
 Additional SPARQL filter functions have been provided to convert Geo 
 predicate properties into WKT strings and calculate Great Circle and 
 Euclidean distances.</p>
-<h3 dir="auto"><a id="user-content-supported-features" class="anchor" aria-hidden="true" href="https://github.com/galbiston/geosparql-jena#supported-features"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3 dir="auto">Supported Features</h3>
+<h4 dir="auto"><a id="user-content-supported-features" class="anchor" aria-hidden="true" href="https://github.com/galbiston/geosparql-jena#supported-features"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h4><h4 dir="auto">Supported Features</h4>
 <p dir="auto">The Geo predicate form of spatial representation is 
 restricted to only 'Point' shapes in the WGS84 spatial/coordinate 
 reference system.
@@ -80,7 +80,7 @@ Therefore, it is <strong>not</strong> recommended to insert new Geo
 predicate properties after a dataset has been converted to GeoSPARQL 
 structure (unless corresponding Geometry and Geometry Literals are 
 included).</p>
-<h3 dir="auto"><a id="user-content-filter-functions" class="anchor" aria-hidden="true" href="https://github.com/galbiston/geosparql-jena#filter-functions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3 dir="auto">Filter Functions</h3>
+<h4 dir="auto"><a id="user-content-filter-functions" class="anchor" aria-hidden="true" href="https://github.com/galbiston/geosparql-jena#filter-functions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h4><h4 dir="auto">Filter Functions</h4>
 <p dir="auto">These filter functions are available in the <code>http://jena.apache.org/function/spatial#</code> namespace and here use the prefix <code>spatialF</code>.</p>
 
 
