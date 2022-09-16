@@ -32,9 +32,9 @@ ORDER BY DESC(?eff)
 ```
 
 
-## Get URI providers and their frequency
+## Get URI providers and their frequency
 
-```
+``` sparql
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
