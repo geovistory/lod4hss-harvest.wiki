@@ -4,6 +4,9 @@
 
 ## Community Data, distances between all places
 
+Some specific filters and features are added for the sake of example
+
+
 ``` sparql
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -20,27 +23,33 @@ PREFIX geo: <http://www.opengis.net/ont/geosparql#>
 prefix spatialF: <http://jena.apache.org/function/spatial#>
 prefix units: <http://www.opengis.net/def/uom/OGC/1.0/> 
 
-SELECT ?subject ?geoPlaceLabel ?subject1 ?geoPlaceLabel1 (spatialF:distance(?place, ?place1, units:kilometre) as ?dis)
+SELECT  (spatialF:distance(?place, ?place1, units:kilometre) as ?km_distance) ?subject ?geoPlaceLabel ?long ?lat ?subject1 ?geoPlaceLabel1 ?long1 ?lat1
 WHERE {
   { SELECT * 
-    WHERE {
-
-   ### example of inverse property
-   ?subject ^ontome:p147 ?presence.
-   ?subject rdfs:label    ?geoPlaceLabel.
-   ?presence ontome:p148 ?place}
+    WHERE {?subject ^ontome:p147 ?presence.
+  ?subject rdfs:label    ?geoPlaceLabel.
+        ?presence ontome:p148 ?place.
+      
+   bind(replace(str(?place), '<http://www.opengis.net/def/crs/EPSG/0/4326>', "", "i") as ?rep)
+   bind( replace( str(?rep), "^[^0-9\\.-]*([-]?[0-9\\.]+) .*$", "$1" ) as ?long )
+   bind( replace( str(?rep), "^.* ([-]?[0-9\\.]+)[^0-9\\.]*$", "$1" ) as ?lat )
+    }
   }   
 
  { SELECT * 
     WHERE {?subject1 ^ontome:p147 ?presence1.
   ?subject1 rdfs:label    ?geoPlaceLabel1.
-        ?presence1 ontome:p148 ?place1}
+        ?presence1 ontome:p148 ?place1.
+    
+   bind(replace(str(?place1), '<http://www.opengis.net/def/crs/EPSG/0/4326>', "", "i") as ?rep1)
+   bind( replace( str(?rep1), "^[^0-9\\.-]*([-]?[0-9\\.]+) .*$", "$1" ) as ?long1 )
+   bind( replace( str(?rep1), "^.* ([-]?[0-9\\.]+)[^0-9\\.]*$", "$1" ) as ?lat1 )}
   }   
 
 
-  FILTER(str(?subject) < str(?subject1))
+  FILTER(str(?subject) < str(?subject1) && CONTAINS(?geoPlaceLabel1, 'Bern CH'))
 }
-LIMIT 20
+LIMIT 30
 ```
 
 
