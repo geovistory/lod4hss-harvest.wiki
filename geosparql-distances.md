@@ -23,9 +23,12 @@ prefix units: <http://www.opengis.net/def/uom/OGC/1.0/>
 SELECT ?subject ?geoPlaceLabel ?subject1 ?geoPlaceLabel1 (spatialF:distance(?place, ?place1, units:kilometre) as ?dis)
 WHERE {
   { SELECT * 
-    WHERE {?subject ^ontome:p147 ?presence.
-  ?subject rdfs:label    ?geoPlaceLabel.
-        ?presence ontome:p148 ?place}
+    WHERE {
+
+   ### example of inverse property
+   ?subject ^ontome:p147 ?presence.
+   ?subject rdfs:label    ?geoPlaceLabel.
+   ?presence ontome:p148 ?place}
   }   
 
  { SELECT * 
