@@ -41,6 +41,7 @@ LIMIT 20
 ```
 
 
+## Basic query structure (to be commented)
 
 ``` sparql
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
