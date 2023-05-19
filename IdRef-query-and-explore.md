@@ -4,7 +4,7 @@
 
 ### Find IdRef sameAs in Geovistory Community Project
 
-#### How many
+<h4>How many</h4>
 
 ```sparql
 SELECT  (COUNT(*) as ?frequency)
