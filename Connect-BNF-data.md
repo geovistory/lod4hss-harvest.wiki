@@ -60,7 +60,7 @@ WHERE {
    
   }
  
- SERVICE <http://data.bnf.fr/sparql/> {
+ SERVICE <http://data.bnf.fr/sparql> {
  ?bnf_about ?p ?o
 }
  
