@@ -71,7 +71,7 @@ ORDER BY DESC(?frequency)
 
 
 
-<h4>Properties of entities of authors</h4>
+<h4>Outgoing properties of entities of authors</h4>
 
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -99,7 +99,8 @@ GROUP BY ?p
 ORDER BY DESC(?frequency)
 ```
 
-<h4>Outgoing properties of entities of authors</h4>
+
+<h4>Outgoing properties of entities related to authors</h4>
 
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
