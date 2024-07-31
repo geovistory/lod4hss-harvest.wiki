@@ -128,4 +128,32 @@ WHERE {
 }
 ```
 
+<h4>Frequency of topics</h4>
 
+```sparql
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ontome: <https://ontome.net/ontology/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+prefix owl: <http://www.w3.org/2002/07/owl#>
+
+
+SELECT ?topic (COUNT(*) as ?eff)
+WHERE {
+          {
+          SELECT ?s ?idRef ?sLabel
+            WHERE 
+            {
+             ?s owl:sameAs ?idRef;
+                 rdfs:label ?sLabel.
+              FILTER (CONTAINS(STR(?idRef), 'idref')) 
+            }
+    # LIMIT 100
+      }
+  SERVICE <https://data.idref.fr/sparql> {
+  ?si <http://id.loc.gov/vocabulary/relators/aut> ?idRef;
+     <http://purl.org/dc/elements/1.1/subject> ?topic} 
+}
+GROUP BY ?topic
+ORDER BY DESC(?eff)
+```
